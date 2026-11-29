@@ -2,7 +2,6 @@ import babel from "@rolldown/plugin-babel";
 import tailwindcss from "@tailwindcss/vite";
 import react, { reactCompilerPreset } from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
-import simpleHtmlPlugin from "vite-plugin-simple-html";
 
 export default defineConfig({
   server: {
@@ -23,9 +22,5 @@ export default defineConfig({
       presets: [reactCompilerPreset()],
     }),
     tailwindcss(),
-
-    simpleHtmlPlugin({
-      minify: true,
-    }),
   ],
 });
